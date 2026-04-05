@@ -1,0 +1,26 @@
+name: smart-traffic-safety
+version: 1.0
+
+api:
+  reset: /reset
+  step: /step
+  state: /state
+
+observation_space:
+  vehicles: list
+  traffic_density: float
+  time_of_day: int
+  risk_level: string
+  steps_left: int
+
+action_space:
+  signal: int
+  alert_police: bool
+  trigger_warning: bool
+
+reward_range: [0.0, 1.0]
+
+tasks:
+  - id: easy
+  - id: medium
+  - id: hard

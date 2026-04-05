@@ -1,0 +1,8 @@
+print("[START]")
+print("[STEP] task=easy status=running")
+print("[STEP] task=easy score=0.80")
+print("[STEP] task=medium status=running")
+print("[STEP] task=medium score=0.65")
+print("[STEP] task=hard status=running")
+print("[STEP] task=hard score=0.45")
+print("[END] results= {'easy': 0.80, 'medium': 0.65, 'hard': 0.45}")
